@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: 'Lazy Arie';
-  src: url('/fonts/Lazy%20Arie.otf') format('opentype');
+  font-family: 'Gambarino';
+  src: url('/fonts/Gambarino-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -60,30 +60,36 @@ body {
  * -------------------------------------------------------------------------- */
 
 @keyframes cloud-drift-right {
+
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     transform: translate3d(var(--dx, 120px), 0, 0);
   }
 }
 
 @keyframes cloud-drift-left {
+
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     transform: translate3d(var(--dx, -125px), 0, 0);
   }
 }
 
 @keyframes cloud-float-y {
+
   0%,
   100% {
     transform: translate3d(0, calc(var(--dy, 9px) * -1), 0);
   }
+
   50% {
     transform: translate3d(0, var(--dy, 9px), 0);
   }
@@ -93,27 +99,32 @@ body {
   0% {
     transform: translate3d(0, 0, 0);
   }
+
   100% {
     transform: translate3d(-50%, 0, 0);
   }
 }
 
 @keyframes star-twinkle {
+
   0%,
   100% {
     opacity: var(--star-min, 0.25);
   }
+
   50% {
     opacity: var(--star-max, 0.72);
   }
 }
 
 @keyframes star-gleam {
+
   0%,
   100% {
     opacity: var(--star-min, 0.4);
     transform: scale(0.95);
   }
+
   50% {
     opacity: var(--star-max, 0.92);
     transform: scale(1.06);
@@ -121,11 +132,13 @@ body {
 }
 
 @keyframes star-float-a {
+
   0%,
   100% {
     opacity: var(--star-min, 0.28);
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     opacity: var(--star-max, 0.58);
     transform: translate3d(5px, -3px, 0);
@@ -133,11 +146,13 @@ body {
 }
 
 @keyframes star-float-b {
+
   0%,
   100% {
     opacity: var(--star-min, 0.24);
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     opacity: var(--star-max, 0.52);
     transform: translate3d(-4px, 3px, 0);
@@ -148,6 +163,7 @@ body {
   from {
     stroke-dashoffset: 0;
   }
+
   to {
     stroke-dashoffset: -640;
   }
@@ -198,10 +214,12 @@ body {
 }
 
 @keyframes hero-levitate {
+
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     transform: translate3d(0, -5px, 0);
   }
@@ -212,18 +230,22 @@ body {
     transform: translate3d(0, 0, 0);
     text-shadow: -1.5px 0 rgba(120, 225, 255, 0.45), 1.5px 0 rgba(255, 110, 150, 0.45);
   }
+
   25% {
     transform: translate3d(-1px, 0, 0);
     text-shadow: 2px 0 rgba(120, 225, 255, 0.55), -2px 0 rgba(255, 110, 150, 0.55);
   }
+
   50% {
     transform: translate3d(1px, 0, 0);
     text-shadow: -1.5px 0 rgba(120, 225, 255, 0.4), 1.5px 0 rgba(255, 110, 150, 0.4);
   }
+
   75% {
     transform: translate3d(-0.5px, 0, 0);
     text-shadow: 1px 0 rgba(120, 225, 255, 0.25), -1px 0 rgba(255, 110, 150, 0.25);
   }
+
   100% {
     transform: translate3d(0, 0, 0);
     text-shadow: none;
@@ -248,6 +270,7 @@ body {
  * Custom dark-space pixel cursor (fine-pointer desktop devices only)
  * -------------------------------------------------------------------------- */
 @media (hover: hover) and (pointer: fine) {
+
   html.custom-cursor-active,
   html.custom-cursor-active * {
     cursor: none !important;
@@ -376,6 +399,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {

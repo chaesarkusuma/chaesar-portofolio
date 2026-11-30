@@ -150,6 +150,32 @@ const PROJECT_META = {
     codeUrl: 'https://github.com/chaesarkusuma/portofolio',
     repoUrl: 'https://github.com/chaesarkusuma/portofolio',
     order: 5
+  },
+  'pokemon.png': {
+    id: 'pokemon-go-catalog',
+    title: 'Pokémon GO Catalog',
+    category: 'Flutter Mobile App',
+    year: '2025',
+    summary:
+      'Aplikasi katalog karakter berbasis Flutter dengan tampilan kartu bergaya playful lengkap dengan informasi elemen tipe, deskripsi karakter, pencarian real-time, dan fitur favorit.',
+    stack: ['Flutter', 'Dart', 'UI Design'],
+    accent: '#FACC15',
+    codeUrl: 'https://github.com/chaesarkusuma/POKEMON_GO.git',
+    repoUrl: 'https://github.com/chaesarkusuma/POKEMON_GO.git',
+    order: 6
+  },
+  'powerranger.png': {
+    id: 'power-rangers-database',
+    title: 'Power Rangers Database',
+    category: 'Flutter UI Redesign',
+    year: '2025',
+    summary:
+      'Hasil eksplorasi UI redesign dan kustomisasi tema dari arsitektur katalog Flutter sebelumnya, dihadirkan dengan tampilan visual yang lebih modern serta tambahan filter berdasarkan warna dan elemen.',
+    stack: ['Flutter', 'Dart', 'UI Redesign'],
+    accent: '#EF4444',
+    codeUrl: 'https://github.com/chaesarkusuma/power_ranger_flutter.git',
+    repoUrl: 'https://github.com/chaesarkusuma/power_ranger_flutter.git',
+    order: 7
   }
 }
 

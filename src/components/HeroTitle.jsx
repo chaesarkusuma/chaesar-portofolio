@@ -94,15 +94,15 @@ function HeroTitle({ isVisible = true }) {
         onMouseEnter={triggerInteraction}
         onFocus={triggerInteraction}
         tabIndex={0}
-        style={{ fontFamily: "'Lazy Arie', serif" }}
-        className={`cursor-default select-none py-0.5 text-center text-[clamp(2.85rem,11.2vw,8.25rem)] font-normal leading-[1.15] text-[#DCDCDC] focus:outline-none sm:py-1 ${
+        style={{ fontFamily: "'Gambarino', 'Fraunces', serif" }}
+        className={`cursor-default select-none py-1 text-center text-[clamp(3.35rem,13vw,9.6rem)] font-normal leading-[1.3] text-[#DCDCDC] focus:outline-none sm:py-1.5 ${
           isGlitching ? 'hero-chromatic-glitch' : ''
         }`}
       >
         {TARGET_CHARS.map((targetChar, index) => (
           <span
             key={index}
-            className="relative inline-block tracking-normal [&:not(:last-child)]:mr-[0.025em]"
+            className="relative inline-block tracking-[0.015em] [&:not(:last-child)]:mr-[0.02em]"
             aria-hidden="true"
           >
             {/* Invisible reference glyph preserves exact kerning & width with zero jitter */}
@@ -118,13 +118,12 @@ function HeroTitle({ isVisible = true }) {
               onAnimationComplete={
                 index === TARGET_CHARS.length - 1
                   ? () => {
-                      if (isVisible) setIsEntranceDone(true)
-                    }
+                    if (isVisible) setIsEntranceDone(true)
+                  }
                   : undefined
               }
-              className={`absolute inset-0 flex items-center justify-center ${
-                isEntranceDone ? '' : 'will-change-[transform,opacity,filter]'
-              }`}
+              className={`absolute inset-0 flex items-center justify-center ${isEntranceDone ? '' : 'will-change-[transform,opacity,filter]'
+                }`}
             >
               {chars[index]}
             </motion.span>

@@ -11,7 +11,7 @@ const EDUCATION_ITEMS = [
     period: '2025 – Present',
     title: 'Vocational High School',
     location: 'Bogor',
-    badge: 'SMA'
+    badge: 'SMK'
   },
   {
     id: 2,
